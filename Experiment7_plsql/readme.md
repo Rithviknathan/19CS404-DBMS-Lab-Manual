@@ -86,7 +86,7 @@ END;
 ```
 <img width="632" height="577" alt="Screenshot 2026-11-30 110146" src="https://github.com/user-attachments/assets/c73b52d2-4abb-44d7-bda8-569fdea9ed62" />
 
----
+
 
 ## 3. Write a PL/SQL program to generate Fibonacci series
 
@@ -127,7 +127,7 @@ END;
 ```      
 <img width="594" height="548" alt="Screenshot 2026-11-30 110645" src="https://github.com/user-attachments/assets/a4632d2d-60b6-4e81-b7c0-0c032343e2b8" />
 
----
+
 
 ## 4. Write a PL/SQL Program to display the number in Reverse Order
 
@@ -159,7 +159,7 @@ END;
 ```
 <img width="629" height="569" alt="Screenshot 2026-12-01 191020" src="https://github.com/user-attachments/assets/f44a35a6-fc3f-4342-a8ff-d66a0f50b630" />
 
----
+
 
 ## 5. Write a PL/SQL program to find the largest of three numbers
 
@@ -193,6 +193,6 @@ END;
 ```
 <img width="605" height="557" alt="Screenshot 2026-12-01 191221" src="https://github.com/user-attachments/assets/3b6d8d23-8c76-4a38-9c39-c0800d84a646" />
 
-```
+
 ## RESULT
 Thus, the PL/SQL programs using variables, conditionals, and loops were executed successfully.
