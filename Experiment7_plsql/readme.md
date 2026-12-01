@@ -37,7 +37,23 @@ END;
 **Expected Output:**  
 Greater number is: 80
 
----
+```
+SET SERVEROUTPUT ON;
+
+DECLARE
+    num1 NUMBER := 80;
+    num2 NUMBER := 50;
+BEGIN
+    IF num1 > num2 THEN
+        DBMS_OUTPUT.PUT_LINE('Greater number is: ' || num1);
+    ELSE
+        DBMS_OUTPUT.PUT_LINE('Greater number is: ' || num2);
+    END IF;
+END;
+/
+```
+<img width="595" height="545" alt="Screenshot 2026-11-30 105756" src="https://github.com/user-attachments/assets/9bb7405d-6332-4351-852d-ee74397a4821" />
+
 
 ## 2. Write a PL/SQL program to Calculate Sum of First N Natural Numbers
 
@@ -49,6 +65,26 @@ Greater number is: 80
 
 **Expected Output:**  
 Sum of first 10 natural numbers is: 55
+```
+SET SERVEROUTPUT ON;
+
+DECLARE
+    n NUMBER := 10;
+    i NUMBER := 1;
+    total NUMBER := 0;
+BEGIN
+    WHILE i <= n LOOP
+        total := total + i;
+        i := i + 1;
+    END LOOP;
+
+    DBMS_OUTPUT.PUT_LINE('Sum of first ' || n ||
+                         ' natural numbers is: ' || total);
+END;
+/
+
+```
+<img width="632" height="577" alt="Screenshot 2026-11-30 110146" src="https://github.com/user-attachments/assets/c73b52d2-4abb-44d7-bda8-569fdea9ed62" />
 
 ---
 
@@ -63,6 +99,33 @@ Sum of first 10 natural numbers is: 55
 **Expected Output:**  
 n = 7  
 Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8
+```
+SET SERVEROUTPUT ON;
+
+DECLARE
+    n NUMBER := 7;
+    a NUMBER := 0;
+    b NUMBER := 1;
+    c NUMBER;
+    i NUMBER := 1;
+BEGIN
+    DBMS_OUTPUT.PUT('Fibonacci sequence: ');
+
+    WHILE i <= n LOOP
+        DBMS_OUTPUT.PUT(a || ', ');
+
+        c := a + b;
+        a := b;
+        b := c;
+
+        i := i + 1;
+    END LOOP;
+
+    DBMS_OUTPUT.NEW_LINE;
+END;
+/
+```      
+<img width="594" height="548" alt="Screenshot 2026-11-30 110645" src="https://github.com/user-attachments/assets/a4632d2d-60b6-4e81-b7c0-0c032343e2b8" />
 
 ---
 
@@ -76,6 +139,25 @@ Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8
 **Expected Output:**  
 n = 1535  
 Reversed number is 5351
+```
+SET SERVEROUTPUT ON;
+
+DECLARE
+    n NUMBER := 1535;
+    rem NUMBER;
+    rev NUMBER := 0;
+BEGIN
+    WHILE n > 0 LOOP
+        rem := MOD(n, 10);
+        rev := (rev * 10) + rem;
+        n := TRUNC(n / 10);
+    END LOOP;
+
+    DBMS_OUTPUT.PUT_LINE('Reversed number is: ' || rev);
+END;
+/
+```
+<img width="629" height="569" alt="Screenshot 2026-12-01 191020" src="https://github.com/user-attachments/assets/f44a35a6-fc3f-4342-a8ff-d66a0f50b630" />
 
 ---
 
@@ -89,6 +171,28 @@ Reversed number is 5351
 **Expected Output:**  
 a = 10, b = 9, c = 15  
 Largest of three number is 15
+```
+SET SERVEROUTPUT ON;
 
+DECLARE
+    a NUMBER := 10;
+    b NUMBER := 9;
+    c NUMBER := 15;
+BEGIN
+    IF a > b AND a > c THEN
+        DBMS_OUTPUT.PUT_LINE('Largest of three numbers is ' || a);
+
+    ELSIF b > a AND b > c THEN
+        DBMS_OUTPUT.PUT_LINE('Largest of three numbers is ' || b);
+
+    ELSE
+        DBMS_OUTPUT.PUT_LINE('Largest of three numbers is ' || c);
+    END IF;
+END;
+/
+```
+<img width="605" height="557" alt="Screenshot 2026-12-01 191221" src="https://github.com/user-attachments/assets/3b6d8d23-8c76-4a38-9c39-c0800d84a646" />
+
+```
 ## RESULT
 Thus, the PL/SQL programs using variables, conditionals, and loops were executed successfully.
